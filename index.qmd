@@ -53,41 +53,234 @@ represent the views of the U.S. Department of Agriculture.
 
 ---
 
-::: {.callout-note icon=false title=""}
-# Contacts
-
-##### **Vermont**
-> **Maryam Nouri-Aiin:**  _maryam.nouri-aiin@uvm.edu | 802-318-2652_
-
-##### **New York**
-> **Tim McCay:** _tmccay@colgate.edu_  
-
-##### **UVM Master Gardener Helpline**
-> **A great resource for general inquiries:** _802-656-5421_
-
 ---
 
-##### **Quick communication**
-Join our WhatsApp group to share updates, ask quick questions, and send photos/videos:  
-[Join WhatsApp Group](https://chat.whatsapp.com/LIT7TFX6Ew43YIKpjAaJSW?mode=gi_t)
+```{=html}
+<style>
+.jw-connect {
+  margin: 40px auto;
+  max-width: 1100px;
+}
 
-![](/images/whatsapp.jpeg){fig-align="center" width="30%"}
+.jw-connect h2,
+.jw-connect h3 {
+  color: #304b38;
+  border-bottom: none;
+}
 
----
+.jw-intro {
+  color: #66736a;
+  margin-bottom: 25px;
+  font-size: 1.05rem;
+}
 
-##### **Have a question (no rush)?**
-You can submit it here anytime:  
+.jw-contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  margin: 25px 0 35px;
+}
 
-<div style="max-width: 900px; margin: auto;">
-  <iframe 
-    width="100%" 
-    height="650px" 
-    src="https://forms.cloud.microsoft/r/JFXc4QaZX9?embed=true" 
-    frameborder="0" 
-    style="border: none;" 
+.jw-contact-card {
+  background: #f5f7f3;
+  border: 1px solid #e0e7dc;
+  border-radius: 12px;
+  padding: 24px;
+  transition: transform 0.2s, box-shadow 0.2s;
+  overflow-wrap: anywhere;
+}
+
+.jw-contact-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 18px rgba(0,0,0,0.06);
+}
+
+.jw-contact-label {
+  color: #628069;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.jw-contact-card h4 {
+  color: #304b38;
+  font-size: 1.1rem;
+  margin: 0 0 12px;
+}
+
+.jw-contact-card a {
+  color: #527557;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.jw-contact-card a:hover {
+  text-decoration: underline;
+}
+
+.jw-whatsapp {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 25px;
+  background: #edf4ec;
+  border: 1px solid #dce8d9;
+  border-radius: 15px;
+  padding: 30px;
+  margin: 30px 0;
+}
+
+.jw-whatsapp-text {
+  flex: 1 1 260px;
+}
+
+.jw-whatsapp h3 {
+  margin-top: 0;
+}
+
+.jw-button {
+  display: inline-block;
+  background: #38684a;
+  color: white !important;
+  padding: 12px 22px;
+  border-radius: 7px;
+  text-decoration: none !important;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.jw-button:hover {
+  background: #294f38;
+}
+
+.jw-qr {
+  background: white;
+  padding: 12px;
+  border-radius: 10px;
+  text-align: center;
+  width: 145px;
+  margin: auto;
+}
+
+.jw-qr img {
+  width: 100%;
+  height: auto;
+}
+
+.jw-qr span {
+  color: #777;
+  font-size: 0.75rem;
+}
+
+.jw-question {
+  margin: 40px 0;
+}
+
+.jw-form {
+  border: 1px solid #e0e7dc;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.jw-form iframe {
+  display: block;
+  width: 100%;
+  height: 650px;
+  border: none;
+}
+</style>
+```
+
+:::: {.jw-connect}
+
+## Connect With Us
+
+::: {.jw-intro}
+Have questions, observations, or experiences to share?
+We'd love to hear from you.
+:::
+
+```{=html}
+<div class="jw-contact-grid">
+
+  <div class="jw-contact-card">
+    <div class="jw-contact-label">Vermont</div>
+    <h4>Maryam Nouri-Aiin</h4>
+    <a href="mailto:maryam.nouri-aiin@uvm.edu">
+      maryam.nouri-aiin@uvm.edu
+    </a>
+    <br>
+    <a href="tel:+18023182652">802-318-2652</a>
+  </div>
+
+  <div class="jw-contact-card">
+    <div class="jw-contact-label">New York</div>
+    <h4>Tim McCay</h4>
+    <a href="mailto:tmccay@colgate.edu">
+      tmccay@colgate.edu
+    </a>
+  </div>
+
+  <div class="jw-contact-card">
+    <div class="jw-contact-label">General Inquiries</div>
+    <h4>UVM Master Gardener Helpline</h4>
+    <a href="tel:+18026565421">802-656-5421</a>
+    <p style="font-size:0.85rem; color:#66736a; margin-top:10px;">
+      A resource for gardening and soil-related questions.
+    </p>
+  </div>
+
+</div>
+```
+
+::::: {.jw-whatsapp}
+
+::: {.jw-whatsapp-text}
+
+### Stay Connected
+
+Join our WhatsApp community to share observations, exchange
+photos and videos, ask quick questions, and stay informed
+about project updates.
+
+[Join WhatsApp Group](https://chat.whatsapp.com/LIT7TFX6Ew43YIKpjAaJSW?mode=gi_t){.jw-button target="_blank"}
+
+:::
+
+::: {.jw-qr}
+
+![](images/whatsapp.jpeg){fig-alt="WhatsApp group QR code"}
+
+<span>Scan to join</span>
+
+:::
+
+:::::
+
+::: {.jw-question}
+
+### Have a Question?
+
+Have something you'd like to ask or share privately?
+Submit your questions anytime using the form below.
+
+```{=html}
+<div class="jw-form">
+  <iframe
+    src="https://forms.cloud.microsoft/r/JFXc4QaZX9?embed=true"
+    title="Project question submission form"
+    loading="lazy"
     allowfullscreen>
   </iframe>
 </div>
+```
+
 :::
+
+::::
 
 ---
