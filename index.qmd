@@ -33,7 +33,7 @@ This is very much a collaborative effort, and your experience and observations a
 
 ::: {style="text-align: center; max-width: 750px; margin: 35px auto;"}
 
-[![Northeast SARE](images/sare-logo.png){width="200px"}](https://projects.sare.org/sare_project/LNE25-489/)
+[![Northeast SARE](images/SARE_Logo.gif){width="200px"}](https://projects.sare.org/sare_project/LNE25-489/)
 
 #### Funding Acknowledgment
 
