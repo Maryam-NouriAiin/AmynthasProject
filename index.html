@@ -204,55 +204,199 @@ ul.task-list li input[type="checkbox"] {
 </section>
 </div>
 <hr>
-<div class="callout callout-style-default callout-note no-icon callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon no-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Note</span>Contacts
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<section id="vermont" class="level5">
-<h5 class="anchored" data-anchor-id="vermont"><strong>Vermont</strong></h5>
-<blockquote class="blockquote">
-<p><strong>Maryam Nouri-Aiin:</strong> <em>maryam.nouri-aiin@uvm.edu | 802-318-2652</em></p>
-</blockquote>
-</section>
-<section id="new-york" class="level5">
-<h5 class="anchored" data-anchor-id="new-york"><strong>New York</strong></h5>
-<blockquote class="blockquote">
-<p><strong>Tim McCay:</strong> <em>tmccay@colgate.edu</em></p>
-</blockquote>
-</section>
-<section id="uvm-master-gardener-helpline" class="level5">
-<h5 class="anchored" data-anchor-id="uvm-master-gardener-helpline"><strong>UVM Master Gardener Helpline</strong></h5>
-<blockquote class="blockquote">
-<p><strong>A great resource for general inquiries:</strong> <em>802-656-5421</em></p>
-</blockquote>
 <hr>
+<style>
+.jw-connect {
+  margin: 40px auto;
+  max-width: 1100px;
+}
+
+.jw-connect h2,
+.jw-connect h3 {
+  color: #304b38;
+  border-bottom: none;
+}
+
+.jw-intro {
+  color: #66736a;
+  margin-bottom: 25px;
+  font-size: 1.05rem;
+}
+
+.jw-contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  margin: 25px 0 35px;
+}
+
+.jw-contact-card {
+  background: #f5f7f3;
+  border: 1px solid #e0e7dc;
+  border-radius: 12px;
+  padding: 24px;
+  transition: transform 0.2s, box-shadow 0.2s;
+  overflow-wrap: anywhere;
+}
+
+.jw-contact-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 18px rgba(0,0,0,0.06);
+}
+
+.jw-contact-label {
+  color: #628069;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.jw-contact-card h4 {
+  color: #304b38;
+  font-size: 1.1rem;
+  margin: 0 0 12px;
+}
+
+.jw-contact-card a {
+  color: #527557;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.jw-contact-card a:hover {
+  text-decoration: underline;
+}
+
+.jw-whatsapp {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 25px;
+  background: #edf4ec;
+  border: 1px solid #dce8d9;
+  border-radius: 15px;
+  padding: 30px;
+  margin: 30px 0;
+}
+
+.jw-whatsapp-text {
+  flex: 1 1 260px;
+}
+
+.jw-whatsapp h3 {
+  margin-top: 0;
+}
+
+.jw-button {
+  display: inline-block;
+  background: #38684a;
+  color: white !important;
+  padding: 12px 22px;
+  border-radius: 7px;
+  text-decoration: none !important;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.jw-button:hover {
+  background: #294f38;
+}
+
+.jw-qr {
+  background: white;
+  padding: 12px;
+  border-radius: 10px;
+  text-align: center;
+  width: 145px;
+  margin: auto;
+}
+
+.jw-qr img {
+  width: 100%;
+  height: auto;
+}
+
+.jw-qr span {
+  color: #777;
+  font-size: 0.75rem;
+}
+
+.jw-question {
+  margin: 40px 0;
+}
+
+.jw-form {
+  border: 1px solid #e0e7dc;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.jw-form iframe {
+  display: block;
+  width: 100%;
+  height: 650px;
+  border: none;
+}
+</style>
+<section id="connect-with-us" class="level2 jw-connect">
+<h2 class="anchored" data-anchor-id="connect-with-us">Connect With Us</h2>
+<div class="jw-intro">
+<p>Have questions, observations, or experiences to share? We’d love to hear from you.</p>
+</div>
+<div class="jw-contact-grid">
+
+  <div class="jw-contact-card">
+    <div class="jw-contact-label">Vermont</div>
+    <h4 class="anchored">Maryam Nouri-Aiin</h4>
+    <a href="mailto:maryam.nouri-aiin@uvm.edu">
+      maryam.nouri-aiin@uvm.edu
+    </a>
+    <br>
+    <a href="tel:+18023182652">802-318-2652</a>
+  </div>
+
+  <div class="jw-contact-card">
+    <div class="jw-contact-label">New York</div>
+    <h4 class="anchored">Tim McCay</h4>
+    <a href="mailto:tmccay@colgate.edu">
+      tmccay@colgate.edu
+    </a>
+  </div>
+
+  <div class="jw-contact-card">
+    <div class="jw-contact-label">General Inquiries</div>
+    <h4 class="anchored">UVM Master Gardener Helpline</h4>
+    <a href="tel:+18026565421">802-656-5421</a>
+    <p style="font-size:0.85rem; color:#66736a; margin-top:10px;">
+      A resource for gardening and soil-related questions.
+    </p>
+  </div>
+
+</div>
+<div class="jw-whatsapp">
+<section id="stay-connected" class="level3 jw-whatsapp-text">
+<h3 class="anchored" data-anchor-id="stay-connected">Stay Connected</h3>
+<p>Join our WhatsApp community to share observations, exchange photos and videos, ask quick questions, and stay informed about project updates.</p>
+<p><a href="https://chat.whatsapp.com/LIT7TFX6Ew43YIKpjAaJSW?mode=gi_t" class="jw-button" target="_blank">Join WhatsApp Group</a></p>
 </section>
-<section id="quick-communication" class="level5">
-<h5 class="anchored" data-anchor-id="quick-communication"><strong>Quick communication</strong></h5>
-<p>Join our WhatsApp group to share updates, ask quick questions, and send photos/videos:<br>
-<a href="https://chat.whatsapp.com/LIT7TFX6Ew43YIKpjAaJSW?mode=gi_t">Join WhatsApp Group</a></p>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="./images/whatsapp.jpeg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:30.0%"></p>
-</figure>
+<div class="jw-qr">
+<p><img src="images/whatsapp.jpeg" class="img-fluid" alt="WhatsApp group QR code"></p>
+<p><span>Scan to join</span></p>
 </div>
-<hr>
-</section>
-<section id="have-a-question-no-rush" class="level5">
-<h5 class="anchored" data-anchor-id="have-a-question-no-rush"><strong>Have a question (no rush)?</strong></h5>
-<p>You can submit it here anytime:</p>
-<div style="max-width: 900px; margin: auto;">
-<p><iframe width="100%" height="650px" src="https://forms.cloud.microsoft/r/JFXc4QaZX9?embed=true" frameborder="0" style="border: none;" allowfullscreen=""> </iframe></p>
+</div>
+<section id="have-a-question" class="level3 jw-question">
+<h3 class="anchored" data-anchor-id="have-a-question">Have a Question?</h3>
+<p>Have something you’d like to ask or share privately? Submit your questions anytime using the form below.</p>
+<div class="jw-form">
+  <iframe src="https://forms.cloud.microsoft/r/JFXc4QaZX9?embed=true" title="Project question submission form" loading="lazy" allowfullscreen="">
+  </iframe>
 </div>
 </section>
-</div>
-</div>
+</section>
 <hr>
 
 
