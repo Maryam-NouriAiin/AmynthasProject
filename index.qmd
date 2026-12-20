@@ -1,5 +1,5 @@
 ---
-title: "Assessing Jumping Worm Impact on Vegetable & Nursey Farms"
+title: "Assessing Jumping Worm Impact on Vegetable & Nursery Farms"
 
 ---
 ::: {#quarto-content}
@@ -28,6 +28,35 @@ A big part of this project is also sharing knowledge. We’ll work on identifyin
 
 This is very much a collaborative effort, and your experience and observations are just as important as the research itself. The goal is to build a clearer, balanced understanding and support soil health and farm sustainability moving forward.
 
+---
+<hr>
+
+<div style="text-align: center; max-width: 750px; margin: 35px auto;">
+
+  <a href="https://projects.sare.org/sare_project/LNE25-489/"
+     target="_blank" rel="noopener noreferrer">
+    <img src="sare-logo.png"
+         alt="Northeast Sustainable Agriculture Research and Education"
+         style="width: 200px; max-width: 80%; height: auto; padding: 25px;">
+  </a>
+
+  <h4>Funding Acknowledgment</h4>
+
+  <p style="font-size: 0.95rem;">
+    This project is supported by the USDA National Institute of Food
+    and Agriculture through the Northeast Sustainable Agriculture
+    Research and Education (SARE) program under subaward
+    <a href="https://projects.sare.org/sare_project/LNE25-489/"
+       target="_blank" rel="noopener noreferrer">LNE25-489</a>.
+  </p>
+
+  <p style="font-size: 0.85rem; color: #666;">
+    The views, findings, conclusions, and recommendations presented
+    on this website are those of the authors and do not necessarily
+    represent the views of the U.S. Department of Agriculture.
+  </p>
+
+</div>
 ---
 
 ::: {.callout-note icon=false title=""}
